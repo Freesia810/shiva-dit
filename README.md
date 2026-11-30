@@ -1,11 +1,12 @@
 # Shiva-DiT
 
+[![Project Page](https://img.shields.io/badge/Project-Page-green.svg)](https://freesia810.github.io/shiva-dit/)
 [![TMLR 2026](https://img.shields.io/badge/TMLR-2026-blue.svg)](https://openreview.net/forum?id=uAAaT1KajI)
 [![arXiv 2602.05605](https://img.shields.io/badge/arXiv-2602.05605-b31b1b.svg)](https://arxiv.org/abs/2602.05605)
 [![GitHub repository](https://img.shields.io/badge/GitHub-Repository-black)](https://github.com/Freesia810/shiva-dit)
 [![Apache 2.0 license](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
 
-Residual-Based Differentiable Top-k Selection for Efficient Diffusion Transformers
+Residual-Based Differentiable Top-k Selection for Efficient Diffusion Transformers ([Project Page](https://freesia810.github.io/shiva-dit/)).
 
 Shiva-DiT accelerates diffusion transformers by processing fewer image tokens in each block. A learned router ranks the tokens, and an adaptive budget sets how many to keep at each layer and denoising step.
 
