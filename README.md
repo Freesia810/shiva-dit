@@ -167,13 +167,15 @@ The repository includes a modified subset of Hugging Face Diffusers with block a
 ## Citation
 
 ```bibtex
-@article{zhang2026shivadit,
-  title   = {Shiva-DiT: Residual-Based Differentiable Top-k Selection for Efficient Diffusion Transformers},
-  author  = {Zhang, Jiaji and Zhao, Hailiang and Wu, Jiaju and Sun, Ruichao and Zhao, Xinkui and Deng, Shuiguang},
-  journal = {Transactions on Machine Learning Research},
-  year    = {2026},
-  month   = nov,
-  url     = {https://openreview.net/forum?id=uAAaT1KajI}
+@article{
+    zhang2026shivadit,
+    title={Shiva-DiT: Residual-Based Differentiable Top-\$k\$ Selection for Efficient Diffusion Transformers},
+    author={Jiaji Zhang and Hailiang Zhao and Jiaju Wu and Ruichao Sun and Xinkui Zhao and Shuiguang Deng},
+    journal={Transactions on Machine Learning Research},
+    issn={2835-8856},
+    year={2026},
+    url={https://openreview.net/forum?id=uAAaT1KajI},
+    note={}
 }
 ```
 
